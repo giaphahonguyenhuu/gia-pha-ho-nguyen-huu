@@ -1,0 +1,1818 @@
+{
+  "title": "Gia Phả Họ Đại Tôn Nguyễn Hữu - Tiểu Tôn Cửa Ất",
+  "exportedAt": "2026-12-11T11:45:36.156Z",
+  "members": [
+    {
+      "bio": "Tên húy là Xưng (còn gọi là Can Vơn), xuất từ Họ Đại Tôn Nguyễn Hữu. Can lấy hai vợ: Bà Chính thất sinh ra nhánh Cửa Giáp (Cố Hữu Vơn); Bà Thứ thất Lê Thị Phác sinh ra nhánh Cửa Ất (Ông Hữu Tình, Ông Hữu Dụ, Bà Thị Thịnh).",
+      "death": "Giỗ 15/5 Âm lịch",
+      "gen": 2,
+      "gender": "male",
+      "grave": "Nghĩa trang họ Đại Tôn (trong 60 ngôi mộ), Thạch Long, Thạch Hà, Hà Tĩnh",
+      "hometown": "Xã Đan Hộ (Thôn Nam Giang, xã Thạch Long, Thạch Hà, Hà Tĩnh)",
+      "id": "can-xung",
+      "name": "Can Nguyễn Hữu Xưng",
+      "rank": "Nhị Lang",
+      "spouses": [
+        {
+          "bio": "Sinh được 1 trai (Cố Hữu Vơn - nhánh Cửa Giáp) và 3 gái. Mộ tại nghĩa trang họ Đại Tôn.",
+          "death": "Giỗ 4/8 Âm lịch",
+          "hometown": "Xứ Trì Khê, xã Thạch Sơn, Thạch Hà, Hà Tĩnh",
+          "name": "Bà Chính Thất (Em ruột Can Thiềng)",
+          "role": "Chính thất"
+        },
+        {
+          "bio": "Mộ táng tại xứ Cồn Chùa, xóm 11 Thôn Nam Giang (xây tháng 3 năm Quý Hợi 1993). Giỗ 20/8 Âm lịch hàng năm tại từ đường Phúc Thiện Đường Trung (nhà ông Hữu Đàn / nhà ông Lương cũ). Sinh 2 trai (Hữu Tình, Hữu Dụ) và 1 gái (Thị Thịnh).",
+          "death": "Giỗ 20/8 Âm lịch",
+          "hometown": "Họ Lê, xóm 10 Hội Cát, xã Đan Chế (Thạch Long, Thạch Hà, Hà Tĩnh)",
+          "name": "Can Bà Lê Thị Phác",
+          "role": "Thứ thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai đầu của Can Hữu Xưng và Bà Chính thất (thuộc chi Cửa Giáp). Sinh 4 trai: Ông Hữu Bân (cha ông Hữu Đôn, Hữu Viên; ông nội Tộc trưởng Hữu Hiền), Ông Hữu Báu (cha ông Hữu Anh), Ông Hữu San (cha ông Hữu Cầu, Hữu Mạo), Ông Hữu Thích (cha ông Hữu Hải, Hữu Hoàn) và 2 gái (Nguyễn Thị Thát, Nguyễn Thị Vượng).",
+      "death": "Giỗ 19/8 Âm lịch",
+      "gen": 3,
+      "gender": "male",
+      "grave": "Cồn Lão (xây năm 1993)",
+      "hometown": "Thôn Nam Giang, Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "huu-von",
+      "name": "Cố Nguyễn Hữu Vơn (Lý Vơn)",
+      "parentId": "can-xung",
+      "rank": "Trưởng Nam (Cửa Giáp)",
+      "spouses": [
+        {
+          "bio": "Sinh 4 trai (Hữu Bân, Hữu Báu, Hữu San, Hữu Thích) và 1 gái (Nguyễn Thị Thát).",
+          "death": "Giỗ 1/6 Âm lịch",
+          "name": "Bà Chính Thất (Em Cố Trí - họ Nguyễn Văn)",
+          "role": "Chính thất"
+        },
+        {
+          "bio": "Sinh 1 gái: Nguyễn Thị Vượng (lấy chồng họ Lê Đình, xóm 10 Hội Cát).",
+          "name": "Bà Lê Thị Vượng",
+          "role": "Thứ thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Tên húy Tình, con trai đầu bà Lê Thị Phác, con trai thứ 2 ông Hữu Xưng, hội viên Hội Phụ lão. Xuất phái thứ nhất Cửa Ất. Sinh hạ được 3 trai, 6 gái.",
+      "birth": "1862",
+      "death": "03/5 Nhâm Thân (1932) • Thọ 70 tuổi",
+      "gen": 3,
+      "gender": "male",
+      "grave": "Nghĩa trang gia đình xứ Chợ Cọi, Thôn Nam Giang, Thạch Long (di quan từ Mọ O Mụ Nàng; lập lăng 3/1994, khắc bia 1/2001)",
+      "hometown": "Thôn Nam Giang, xã Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "huu-tinh",
+      "name": "Ông Nguyễn Hữu Tình",
+      "parentId": "can-xung",
+      "rank": "Nhị Lang (Phái 1 - Cửa Ất)",
+      "spouses": [
+        {
+          "bio": "Hội viên Hội Bảo Thọ. Mộ di quan từ Cồn Ngần, Cồn Mí về nghĩa trang gia đình xứ Chợ Cọi (lập lăng 3/1994, khắc bia 1/2001).",
+          "birth": "1869",
+          "death": "09/3 Bính Tý (1936) • Thọ 67 tuổi",
+          "hometown": "Con gái đầu Can Trương Hữu Tịch, xóm 12 Thôn Nam Giang, Thạch Long",
+          "name": "Bà Trương Thị Tịch",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 2 của Can Bà Lê Thị Phác, em ruột ông Hữu Tình. Xuất phái thứ 2 Cửa Ất (cha của ông Hữu Quế, ông Hữu Sum - có gia phả riêng).",
+      "gen": 3,
+      "gender": "male",
+      "hometown": "Thôn Nam Giang, xã Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "huu-du",
+      "name": "Ông Nguyễn Hữu Dụ",
+      "parentId": "can-xung",
+      "rank": "Tam Lang (Phái 2 - Cửa Ất)",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Con gái thứ 3 của Can Bà Lê Thị Phác, lấy chồng về xã Hộ Độ, huyện Lộc Hà, tỉnh Hà Tĩnh.",
+      "gen": 3,
+      "gender": "female",
+      "hometown": "Lấy chồng về xã Hộ Độ, huyện Lộc Hà, tỉnh Hà Tĩnh",
+      "id": "thi-thinh",
+      "name": "Bà Nguyễn Thị Thịnh",
+      "parentId": "can-xung",
+      "rank": "Trưởng Nữ",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Lấy ông Nguyễn Doãn Thát (xóm Hạ Hàn, Thạch Sơn). Sinh 6 con trai: Nguyễn Doãn Hồng, Nguyễn Doãn Em, Nguyễn Doãn Tiến, Nguyễn Doãn Tỉu, Nguyễn Doãn Tỉu, Liệt sĩ Nguyễn Doãn Chương. Cháu đích tôn Nguyễn Doãn Dần thờ phụng.",
+      "death": "Giỗ 28/8 Âm lịch",
+      "gen": 4,
+      "gender": "female",
+      "hometown": "Xóm Hạ Hàn, xã Thạch Sơn, Thạch Hà, Hà Tĩnh",
+      "id": "thi-di",
+      "name": "Bà Nguyễn Thị Đị",
+      "parentId": "huu-tinh",
+      "rank": "Con gái thứ 1",
+      "spouses": [
+        {
+          "hometown": "Xóm Hạ Hàn, xã Thạch Sơn, Thạch Hà, Hà Tĩnh",
+          "name": "Ông Nguyễn Doãn Thát",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Lấy ông Nguyễn Duy Viên. Sinh 13 con: Nguyễn Duy Viên (mất ở Lào), Nguyễn Duy Trù, Nguyễn Duy Ba, Nguyễn Duy Tỉu, Nguyễn Thị Em, Nguyễn Duy Năm, Nguyễn Duy Lục, Nguyễn Duy Sĩ và 5 người mất nhỏ. Con thứ Nguyễn Duy Lục thờ phụng.",
+      "death": "Giỗ 8/12 Âm lịch",
+      "gen": 4,
+      "gender": "female",
+      "hometown": "Xóm Ngọc Lụy (xóm 13), xã Thạch Thượng, Thạch Hà, Hà Tĩnh",
+      "id": "thi-hai",
+      "name": "Bà Nguyễn Thị Hai",
+      "parentId": "huu-tinh",
+      "rank": "Con gái thứ 2",
+      "spouses": [
+        {
+          "hometown": "Xóm Ngọc Lụy (xóm 13), xã Thạch Thượng, Thạch Hà, Hà Tĩnh",
+          "name": "Ông Nguyễn Duy Viên",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Lấy ông Bùi Đàn, sinh 1 con trai là Bùi Đạt (sinh 25/3 Quý Hợi 1923, mất 17/11 Bảo Đại thứ 15 tại Xiêng Khoảng, Lào). Bà mất sau khi sinh con 4 tháng.",
+      "death": "09/7 Quý Hợi (1923)",
+      "gen": 4,
+      "gender": "female",
+      "hometown": "Thôn Phú Hào, xã Trung Tiết (KP 6, P. Nam Hà, TP Hà Tĩnh)",
+      "id": "thi-em",
+      "name": "Bà Nguyễn Thị Em",
+      "parentId": "huu-tinh",
+      "rank": "Con gái thứ 3",
+      "spouses": [
+        {
+          "hometown": "Thôn Phú Hào, xã Trung Tiết (P. Nam Hà, TP Hà Tĩnh)",
+          "name": "Ông Bùi Đàn",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "anecdotes": [
+        {
+          "author": "Trích Phả ký Tiểu Tôn Cửa Ất",
+          "content": "Năm 1934, ông Nguyễn Hữu Lương dựng nên cơ nghiệp ngôi nhà gỗ khang trang tại Thôn Nam Giang, trước cửa treo bốn chữ đại tự 'PHÚC THIỆN ĐƯỜNG TRUNG' (gia đình có phúc, ở hiền gặp lành).\nSuốt 9 năm ròng từ tháng 9/1936 đến Cách mạng Tháng Tám 1945, giữa vòng vây gắt gao của thực dân phong kiến, vợ chồng ông bà đã hết lòng che chở, nuôi giấu đồng chí Nguyễn Thái Cư (cán bộ cách mạng tiền khởi nghĩa 30–31) hoạt động bí mật tại xã Đan Hộ được an toàn tuyệt đối; đồng thời mở lớp dạy chữ Quốc ngữ cho bà con trong làng.",
+          "id": "anec_luong_1",
+          "period": "Tháng 9/1936 – Tháng 8/1945",
+          "title": "Chín năm nuôi giấu cán bộ cách mạng trong ngôi nhà 'Phúc Thiện Đường Trung'",
+          "photos": [],
+          "mediaList": []
+        }
+      ],
+      "bio": "Con trai đầu ông Hữu Tình, Đảng viên ĐCSVN (1947). Từ 1936–1945 nuôi giấu cán bộ cách mạng Nguyễn Thái Cư an toàn tuyệt đối. Chủ tịch UBND hành chính kháng chiến xã Long Đan (1949–1952), Trưởng ban đắp đê Hà Lầm Xá (1953). Năm 1934 xây dựng từ đường 'Phúc Thiện Đường Trung'. Được Nhà nước tặng Bằng có công với nước và Bằng khen UBND tỉnh Hà Tĩnh. Có 2 vợ, sinh được 15 người con (10 trai, 5 gái).",
+      "birth": "Giáp Thìn (1904)",
+      "death": "26/12 Ất Mùi (1955) • Thọ 52 tuổi",
+      "gen": 4,
+      "gender": "male",
+      "grave": "Nghĩa trang gia đình xứ Chợ Cọi, Thôn Nam Giang (di quan từ Vực Lồ mùa Đông Mậu Tuất 1958; lập lăng 3/1994, khắc bia 1/2001)",
+      "hometown": "Thôn Nam Giang, xã Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "huu-luong",
+      "name": "Ông Nguyễn Hữu Lương",
+      "parentId": "huu-tinh",
+      "rank": "Nhất Lang",
+      "spouses": [
+        {
+          "bio": "Hội viên Hội Bảo Thọ, Bằng khen có công với nước. Mất tại BV Bạch Mai Hà Nội, theo nguyện vọng được rửa tội Công giáo (họ Lộc Thủy làm lễ), năm 1966 di quan về nghĩa trang gia đình xứ Chợ Cọi. Sinh 4 trai, 3 gái (Hữu Toàn, Hữu Cơ, Hữu Tùng, Hữu Bách, Thị Qua, Thị Lan, Thị Huệ).",
+          "birth": "Bính Ngọ (1906)",
+          "death": "07/4/1956 • Thọ 50 tuổi",
+          "hometown": "Con gái thứ 5 Cố Cữu Cung (họ Phan Sĩ), làng Ngọc Điền, Thạch Thượng, TT Thạch Hà",
+          "name": "Bà Phan Thị Cúc",
+          "role": "Chính thất"
+        },
+        {
+          "bio": "Mẹ Liệt sĩ, Hội viên Hội Bảo Thọ, Bằng có công với nước, Huy chương Kháng chiến chống Mỹ hạng 2, Bảng vàng danh dự. Mộ tại nghĩa trang gia đình xứ Chợ Cọi. Sinh 6 trai, 2 gái (Hữu Đồng, Hữu Đàn, Liệt sĩ Hữu Quán, Hữu Đỏ, Hữu Lý, Hữu Mậu, Thị Sen, Thị Dần).",
+          "birth": "Bính Thìn (1916)",
+          "death": "03/7 Mậu Thìn (1988) • Thọ 73 tuổi",
+          "hometown": "Con gái thứ 6 Cố Tông Đậu (họ Nguyễn Lương), làng Húi, xã Vượng Lộc, Can Lộc, Hà Tĩnh",
+          "name": "Bà Nguyễn Thị Lục (Bà Tùng)",
+          "role": "Thứ thất"
+        }
+      ]
+    },
+    {
+      "anecdotes": [
+        {
+          "author": "Ghi chép của con cháu đời sau",
+          "content": "Đầu mùa Xuân năm Quý Hợi 1983, ông Nguyễn Hữu Đống dẫn con cháu ra nghĩa trang gia đình tại xứ Chợ Cọi để tảo mộ tổ tiên. Giữa buổi tảo mộ hôm ấy, ông lặng lẽ ngắm thế đất rồi chỉ một vị trí trang trọng bên phần mộ các bậc tiền nhân và dặn con cháu mai sau an táng mình tại đó. Đến ngày 26 tháng 11 cùng năm, ông từ trần tại quê nhà và được con cháu an táng đúng nơi ông đã chọn.",
+          "id": "anec_dong_1",
+          "period": "Đầu Xuân Quý Hợi (1983)",
+          "title": "Chuyến đi tảo mộ đầu Xuân Quý Hợi 1983 và huyệt mộ tự chọn",
+          "photos": [],
+          "mediaList": []
+        }
+      ],
+      "bio": "Con trai thứ 2 ông Hữu Tình, Đảng viên ĐCSVN (1948), thư ký riêng cho Bí thư Tỉnh ủy Hà Tĩnh sau CMT8, Huy chương Kháng chiến chống Mỹ hạng 3, Hội viên Hội Bảo Thọ. Đồng tác giả khôi phục Gia phả năm 1981–1982. Sinh 4 trai, 3 gái.",
+      "birth": "Mậu Thân (1908)",
+      "death": "26/11 Quý Hợi (1983) • Thọ 75 tuổi",
+      "gen": 4,
+      "gender": "male",
+      "grave": "Nghĩa trang gia đình xứ Chợ Cọi, Thôn Nam Giang (do chính ông tự chọn huyệt đầu Xuân 1983; lập lăng 3/1994, khắc bia 1/2001)",
+      "hometown": "Thôn Nam Giang, xã Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "huu-dong-4",
+      "name": "Ông Nguyễn Hữu Đống",
+      "parentId": "huu-tinh",
+      "rank": "Nhị Lang",
+      "spouses": [
+        {
+          "bio": "Hội viên Hội Bảo Thọ, xã viên HTXNN. Mộ tại nghĩa trang gia đình xứ Chợ Cọi.",
+          "birth": "Nhâm Tý (1912)",
+          "death": "20/10 Đinh Mão (1987)",
+          "hometown": "Con gái thứ 7 cụ Hàn Lê ở Vĩnh Lại, xã Cẩm Vịnh, Cẩm Xuyên, Hà Tĩnh",
+          "name": "Bà Lê Thị Cửu",
+          "role": "Chính thất"
+        }
+      ]
+    },
+    {
+      "bio": "Lấy ông Nguyễn Phùng An. Sinh 2 trai (Nguyễn Phùng Qua mất sớm, Nguyễn Phùng Quý - Giám đốc/Thẩm phán Tòa án Hà Tĩnh) và 6 gái (Thị An, Thị Niệm, Thị Huệ, Thị Dần, Thị Phú, Thị Vinh). Con trai Nguyễn Phùng Quý thờ phụng giỗ 21/10 Âm lịch.",
+      "death": "21/10 Canh Thân (1980)",
+      "gen": 4,
+      "gender": "female",
+      "hometown": "Xóm Ngọc Điền, Thạch Thượng (KP 8, TT Thạch Hà, Hà Tĩnh)",
+      "id": "thi-sau",
+      "name": "Bà Nguyễn Thị Sáu",
+      "parentId": "huu-tinh",
+      "rank": "Con gái thứ 4",
+      "spouses": [
+        {
+          "hometown": "Xóm Ngọc Điền, Thạch Thượng, TT Thạch Hà",
+          "name": "Ông Nguyễn Phùng An",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 3 ông Hữu Tình, mất từ thuở nhỏ, mộ thất lạc.",
+      "gen": 4,
+      "gender": "male",
+      "id": "huu-bay",
+      "name": "Ông Nguyễn Hữu Bảy",
+      "parentId": "huu-tinh",
+      "rank": "Tam Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Lấy ông Nguyễn Đình Xảo. Sinh 3 con: Nguyễn Đình Cung (nay là Nguyễn Đình Hoan - thờ phụng), Nguyễn Đình Thành (mất sớm), Nguyễn Thị Đỏ (mất sớm).",
+      "birth": "1913",
+      "death": "21/10 Bính Tý (1996) • Giỗ 21/4 Âm lịch",
+      "gen": 4,
+      "gender": "female",
+      "hometown": "Thôn Kim Tiến, xã Kỳ Bắc, Kỳ Anh, Hà Tĩnh",
+      "id": "thi-con",
+      "name": "Bà Nguyễn Thị Con",
+      "parentId": "huu-tinh",
+      "rank": "Con gái thứ 5",
+      "spouses": [
+        {
+          "hometown": "Thôn Kim Tiến, xã Kỳ Bắc, Kỳ Anh, Hà Tĩnh",
+          "name": "Ông Nguyễn Đình Xảo",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Lấy ông Đặng Đình Liêm. Sinh 4 trai (Đặng Đình Sơn, Đặng Đình Chính - Kỹ sư/GĐ Đầu máy xe lửa Vinh, Đặng Đình Nhật - cán bộ đường sắt, Đặng Đình Băng) và 3 gái (Đặng Thị Phi - giáo viên, Đặng Thị Nguyệt, Đặng Thị Hoa).",
+      "birth": "1920",
+      "gen": 4,
+      "gender": "female",
+      "hometown": "Làng Thái Thượng, xã Thạch Lâm, Thạch Hà, Hà Tĩnh",
+      "id": "thi-rot",
+      "name": "Bà Nguyễn Thị Rớt",
+      "parentId": "huu-tinh",
+      "rank": "Con gái thứ 6",
+      "spouses": [
+        {
+          "hometown": "Làng Thái Thượng, xã Thạch Lâm, Thạch Hà, Hà Tĩnh",
+          "name": "Ông Đặng Đình Liêm",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con gái đầu của ông Hữu Lương và bà Phan Thị Cúc.",
+      "birth": "1923",
+      "death": "1925 • Thọ 2 tuổi",
+      "gen": 5,
+      "gender": "female",
+      "grave": "Nghĩa trang gia đình xứ Chợ Cọi (xây ốp gạch khắc bia 1/2001)",
+      "id": "thi-qua",
+      "name": "Bà Nguyễn Thị Qua",
+      "parentId": "huu-luong",
+      "rank": "Trưởng Nữ (Con bà Cúc)",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Tên húy Lâm, thường gọi Hữu Toàn, Trưởng Tôn Cửa Ất, đồng chủ trì biên soạn Gia phả năm 2007. Thời chống Pháp công tác tại Công binh xưởng Quân khu 4, Nông trường Hương Sơn; từ 1959 chuyển lên Mỏ Apatit Lào Cai giữ chức Trưởng phòng Đời sống mỏ đến khi nghỉ hưu. Huân chương Kháng chiến chống Mỹ hạng 2, Hội viên Hội Bảo Thọ.",
+      "birth": "10/4 Mậu Thìn (1928)",
+      "gen": 5,
+      "gender": "male",
+      "hometown": "Thôn Nam Giang, Thạch Long / Lào Cai / Sơn Tây",
+      "id": "huu-toan",
+      "name": "Ông Nguyễn Hữu Toàn (Hữu Lâm)",
+      "parentId": "huu-luong",
+      "rank": "Nhất Lang (Trưởng Tôn)",
+      "spouses": [
+        {
+          "bio": "Mộ tại nghĩa trang gia đình xứ Chợ Cọi. Sinh 2 con trai: Hữu Tân, Hữu Hùng.",
+          "birth": "Canh Ngọ (1930)",
+          "death": "25/5 Quý Mão (1963) • Thọ 33 tuổi",
+          "hometown": "Làng Gia Hanh, xã Nhân Lộc, Can Lộc, Hà Tĩnh",
+          "name": "Bà Phan Thị Thục",
+          "role": "Chính thất"
+        },
+        {
+          "bio": "Cán bộ lương thực nghỉ hưu tại phố Cầu Trì, P. Sơn Lộc, TX Sơn Tây, Hà Nội. Huân chương Kháng chiến chống Mỹ hạng 3. Sinh 1 con trai: Hữu Quyết.",
+          "birth": "28/2 Mậu Dần (1938)",
+          "hometown": "Thôn Phú Xuyên, xã Phú Châu, Ba Vì (xã Vật Lại, TP Hà Nội)",
+          "name": "Bà Nguyễn Thị Đích",
+          "role": "Thứ thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 2 ông Hữu Lương (con bà Phan Thị Cúc). Năm 1958 làm công nhân Lâm trường Chúc A (Hương Khê), 1968 về Công ty Lâm hải sản Nghệ Tĩnh đến khi nghỉ hưu. Năm 1990 chuyển gia đình vào vùng kinh tế mới Thôn 5, xã Gia Lâm, Lâm Hà, Lâm Đồng lập nghiệp. Huân chương Kháng chiến chống Mỹ hạng 2, 2 Bằng khen Hội đồng Bộ trưởng. Sinh 4 trai, 3 gái.",
+      "birth": "Canh Ngọ (1930)",
+      "gen": 5,
+      "gender": "male",
+      "hometown": "Thôn 5, xã Gia Lâm, huyện Lâm Hà, tỉnh Lâm Đồng",
+      "id": "huu-co",
+      "name": "Ông Nguyễn Hữu Cơ",
+      "parentId": "huu-luong",
+      "rank": "Nhị Lang",
+      "spouses": [
+        {
+          "bio": "BCH Phụ nữ xã Thạch Minh, Huy chương Kháng chiến chống Mỹ hạng 3, Hội viên Hội Bảo Thọ.",
+          "birth": "Bính Tý (1936)",
+          "hometown": "Con gái thứ 4 cụ Đậu Hạng, Thôn 5, xã Thạch Minh, Thạch Hà, Hà Tĩnh",
+          "name": "Bà Đậu Thị Tuyết",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 3 ông Hữu Lương (con bà Phan Thị Cúc). Năm 1959 lên Mỏ Apatit Lào Cai, năm 1960 làm cán bộ thu mua thực phẩm huyện Bát Xát, năm 1967 làm Phó cửa hàng thực phẩm TX Cam Đường đến khi nghỉ hưu. Huân chương Kháng chiến chống Mỹ hạng 3. Sinh 2 trai, 1 gái.",
+      "birth": "Quý Dậu (1933)",
+      "death": "17/10 Ất Hợi (1995) • Thọ 62 tuổi",
+      "gen": 5,
+      "gender": "male",
+      "grave": "Nghĩa trang cây số 7 xã Nam Cường, TX Cam Đường, TP Lào Cai (nguyện vọng quy tập về xứ Chợ Cọi)",
+      "hometown": "Khu tập thể Dược, TX Cam Đường, TP Lào Cai",
+      "id": "huu-tung",
+      "name": "Ông Nguyễn Hữu Tùng",
+      "parentId": "huu-luong",
+      "rank": "Tam Lang",
+      "spouses": [
+        {
+          "bio": "Cán bộ Dược phẩm TX Cam Đường nghỉ hưu, Huy chương Kháng chiến chống Mỹ hạng 3, Hội viên Hội Bảo Thọ.",
+          "birth": "01/01 Canh Thìn (1940)",
+          "hometown": "Con gái út ông bà Lê Doãn Năm, xóm Đồng Xuân, xã Hộ Độ, Lộc Hà, Hà Tĩnh",
+          "name": "Bà Lê Thị Cỏn",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 4 ông Hữu Lương (con bà Phan Thị Cúc), đồng biên soạn Gia phả năm 2007. Từ 1960 công tác tại Phòng Giáo dục và Phòng Thông tin UBND TX Hà Tĩnh, đề bạt Phó phòng năm 1980, nghỉ hưu năm 1991. Huân chương Kháng chiến chống Mỹ hạng 2, Kỷ niệm chương VH-TT, Huy chương Công đoàn. Sinh 3 trai, 2 gái.",
+      "birth": "20/12 Ất Hợi (1935)",
+      "gen": 5,
+      "gender": "male",
+      "hometown": "Khối phố 13, Phường Bắc Hà, TP Hà Tĩnh",
+      "id": "huu-bach",
+      "name": "Ông Nguyễn Hữu Bách",
+      "parentId": "huu-luong",
+      "rank": "Tứ Lang",
+      "spouses": [
+        {
+          "bio": "Công nhân Dược phẩm tỉnh Hà Tĩnh (1967–nghỉ hưu), Huy chương Kháng chiến chống Mỹ hạng Nhất.",
+          "birth": "10/02 Giáp Thân (1944)",
+          "hometown": "Con gái thứ 4 Cố Nguyễn Văn Lam & bà Lê Thị Triển, xóm Liên Xuân, Hộ Độ, Lộc Hà",
+          "name": "Bà Nguyễn Thị Oánh",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Lấy ông Phan Danh Tiến. Sinh 4 trai (Liệt sĩ Phan Danh Thọ, Phan Danh Ngọc, Phan Danh Báu, Phan Danh Phúc) và 3 gái (Phan Thị Quý mất 18 tuổi, Phan Thị Hường, Phan Thị Hạnh).",
+      "birth": "Đinh Sửu (1937)",
+      "gen": 5,
+      "gender": "female",
+      "hometown": "Xóm Trung Tiến, xã Thạch Ngọc, Thạch Hà, Hà Tĩnh",
+      "id": "thi-lan",
+      "name": "Bà Nguyễn Thị Lan",
+      "parentId": "huu-luong",
+      "rank": "Con gái thứ 2 (Con bà Cúc)",
+      "spouses": [
+        {
+          "hometown": "Xóm Trung Tiến, xã Thạch Ngọc, Thạch Hà, Hà Tĩnh",
+          "name": "Ông Phan Danh Tiến",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Lấy ông Đậu Minh Tân. Sinh 3 trai (Đậu Đức Minh, Đậu Đức Quang, Đậu Đức Vĩnh) và 2 gái (Đậu Thị Xuân, Đậu Thị Yêu).",
+      "birth": "Canh Thìn (1940)",
+      "gen": 5,
+      "gender": "female",
+      "hometown": "Thôn 5, xã Thạch Minh, Thạch Hà, Hà Tĩnh",
+      "id": "thi-hue",
+      "name": "Bà Nguyễn Thị Huệ",
+      "parentId": "huu-luong",
+      "rank": "Con gái thứ 3 (Con bà Cúc)",
+      "spouses": [
+        {
+          "hometown": "Thôn 5, xã Thạch Minh, Thạch Hà, Hà Tĩnh",
+          "name": "Ông Đậu Minh Tân",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 5 ông Hữu Lương (con trai đầu bà Nguyễn Thị Lục). Thoát ly 18/4 Giáp Thìn 1964 vào công tác tại Nông trường Việt Trung, Quảng Bình; hy sinh ngày 18/03/1965 do máy bay Mỹ ném bom, được công nhận Tử sĩ. Giỗ 18/03 Âm lịch do ông Hữu Đàn thờ phụng.",
+      "birth": "Mậu Dần (1938)",
+      "death": "18/03 Ất Tỵ (1965) • Hy sinh tại Quảng Bình",
+      "gen": 5,
+      "gender": "male",
+      "grave": "Nghĩa trang gia đình xứ Chợ Cọi (quy tập 8/1993; lập lăng 1994, khắc bia 1/2001)",
+      "hometown": "Thôn Nam Giang, xã Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "huu-dong-5",
+      "name": "Liệt sĩ Nguyễn Hữu Đồng",
+      "parentId": "huu-luong",
+      "rank": "Ngũ Lang (Con đầu bà Lục)",
+      "spouses": [
+        {
+          "bio": "Chưa có con; sau mãn tang chồng năm 1968 về quê tái giá với ông Dương Biểu.",
+          "hometown": "Con gái ông Cữu Lại & bà Bảy/Thao (họ Nguyễn Đức), xóm Thống Nhất, Hậu Lộc, Lộc Hà",
+          "name": "Bà Nguyễn Thị San",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "anecdotes": [
+        {
+          "author": "Phả ký Tiểu Tôn năm Đinh Hợi (2007)",
+          "content": "Sau biến cố năm 1954, ngôi nhà cổ của ông bà Hữu Lương bị trưng dụng làm kho hợp tác xã. Đến năm 2001, mái nhà xuống cấp, tường rạn nứt nên địa phương cho phép hóa giá. Dù có 4 người muốn mua, nhờ sự trân trọng truyền thống cách mạng của gia đình, chính quyền đã ưu tiên cho chủ cũ.\nÔng Nguyễn Hữu Đàn đã đứng chủ mua lại ngôi nhà, cùng anh em con cháu dốc tâm sức trùng tu khang trang như xưa để làm nơi thờ phụng Can Bà Lê Thị Phác và tổ tiên Cửa Ất — đưa báu vật của cội nguồn trở về với gia tộc sau gần nửa thế kỷ thất lạc.",
+          "id": "anec_dan_1",
+          "period": "Năm 2001",
+          "title": "Hành trình 50 năm chuộc lại báu vật từ đường 'Phúc Thiện Đường Trung'",
+          "photos": [],
+          "mediaList": []
+        }
+      ],
+      "bio": "Con trai thứ 6 ông Hữu Lương (con thứ 2 bà Nguyễn Thị Lục). Đi TNXP chống Mỹ, năm 1973 lái xe tại Công ty Cơ giới giao thông Hà Tĩnh đến năm 1994 nghỉ hưu. Thương binh 4/4, Huân chương Kháng chiến chống Mỹ hạng 2, Kỷ niệm chương TNXP. Năm 2001 đứng chủ chuộc lại và trùng tu ngôi nhà cổ 'Phúc Thiện Đường Trung' của cha ông để phụng thờ tổ tiên Cửa Ất. Sinh 1 trai, 5 gái.",
+      "birth": "01/6 Canh Thìn (1940)",
+      "gen": 5,
+      "gender": "male",
+      "hometown": "Từ đường Phúc Thiện Đường Trung, Thôn Nam Giang, Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "huu-dan",
+      "name": "Ông Nguyễn Hữu Đàn",
+      "parentId": "huu-luong",
+      "rank": "Lục Lang (Con thứ 2 bà Lục)",
+      "spouses": [
+        {
+          "bio": "Huy chương Kháng chiến chống Mỹ hạng 2, Hội viên Hội Bảo Thọ.",
+          "birth": "18/12 Quý Mùi (1943)",
+          "hometown": "Con gái ông Phan Văn Quang & bà Phan Thị Phượng, xóm Tiên Tiến, xã Thạch Ngọc, Thạch Hà",
+          "name": "Bà Phan Thị Lan",
+          "role": "Chính thất"
+        }
+      ]
+    },
+    {
+      "bio": "Con trai thứ 3 của bà Nguyễn Thị Lục. Thoát ly 18/4 Giáp Thìn 1964 vào công tác tại Nông trường Việt Trung, Quảng Bình; hy sinh ngày 08/8 Bính Ngọ 1966. Được Nhà nước tặng danh hiệu Liệt sĩ, Huân chương Kháng chiến chống Mỹ hạng 3. Giỗ 8/8 Âm lịch do ông Hữu Đàn thờ phụng.",
+      "birth": "Quý Mùi (1943)",
+      "death": "08/8 Bính Ngọ (1966) • Thọ 23 tuổi",
+      "gen": 5,
+      "gender": "male",
+      "grave": "Nghĩa trang gia đình xứ Chợ Cọi (quy tập 8/1983; lập lăng 3/1994, khắc bia 1/2001)",
+      "hometown": "Thôn Nam Giang, xã Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "huu-quan",
+      "name": "Liệt sĩ Nguyễn Hữu Quán",
+      "parentId": "huu-luong",
+      "rank": "Con trai thứ 3 (Con bà Lục)",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Mất từ thuở nhỏ.",
+      "gen": 5,
+      "gender": "male",
+      "grave": "Gò Cồn Sang chợ Vực, xứ Đồng Cửa, Thôn Nam Giang (thất lạc)",
+      "id": "huu-do",
+      "name": "Ông Nguyễn Hữu Đỏ",
+      "parentId": "huu-luong",
+      "rank": "Con trai thứ 4 (Con bà Lục)",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Con trai thứ 7 ông Hữu Lương (con thứ 5 bà Nguyễn Thị Lục). Năm 1965 làm cán bộ thống kê kế toán Lâm trường Hương Sơn (Hà Tĩnh) và Tuyên Quang; năm 1969 lên Mỏ Apatit Lào Cai làm cán bộ trắc địa đến khi nghỉ hưu. Huân chương Kháng chiến chống Mỹ hạng 3, Hội viên Hội Bảo Thọ. Sinh 1 trai, 2 gái.",
+      "birth": "09/9 Ất Dậu (1945)",
+      "gen": 5,
+      "gender": "male",
+      "hometown": "Phường Pom Hán, TX Cam Đường, TP Lào Cai",
+      "id": "huu-ly",
+      "name": "Ông Nguyễn Hữu Lý",
+      "parentId": "huu-luong",
+      "rank": "Thất Lang (Con thứ 5 bà Lục)",
+      "spouses": [
+        {
+          "bio": "Trung cấp Hóa, công tác tại phòng CKS Mỏ Apatit nghỉ hưu, Huân chương Kháng chiến chống Mỹ hạng 3.",
+          "birth": "25/11 Quý Sửu (1949)",
+          "hometown": "Con gái ông Phan Cẩn, làng Cương Gián, xã Xuân Song, Nghi Xuân, Hà Tĩnh",
+          "name": "Bà Phan Thị Tâm",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "anecdotes": [
+        {
+          "author": "Con cháu Tiểu Tôn Cửa Ất ghi nhận",
+          "content": "Sau biến cố năm 1954 khiến cuốn gia phả chữ Hán cũ bị thất lạc, đến mùa Đông Tân Dậu 1981 – tháng Giêng Nhâm Tuất 1982, các bậc cao niên trong họ đã chung tay phục dựng lại gia phả.\nĐến đầu xuân năm Đinh Hợi (2007), dưới sự chủ trì của Tộc trưởng Nguyễn Hữu Hiền và Trưởng Tôn Nguyễn Hữu Toàn, ông Nguyễn Hữu Mậu đã trực tiếp đi gặp gỡ các chi nhánh từ Hà Tĩnh, Nghệ An ra tới Hà Nội, Lào Cai, vào tận Lâm Đồng để đối chiếu từng ngày sinh, ngày giỗ, mộ chí và cẩn trọng sao chép hoàn chỉnh cuốn Phả ký Tiểu Tôn lưu truyền cho muôn đời sau.",
+          "id": "anec_mau_1",
+          "period": "Tháng Giêng – Tháng 3 năm Đinh Hợi (2007)",
+          "title": "Tâm huyết phục dựng và hoàn thiện cuốn Phả Ký Tiểu Tôn năm Đinh Hợi (2007)",
+          "photos": [],
+          "mediaList": []
+        }
+      ],
+      "bio": "Con trai thứ 8 ông Hữu Lương (con thứ 6 bà Nguyễn Thị Lục), người trực tiếp sưu tầm, sao chép và hoàn thiện cuốn Phả ký Tiểu Tôn năm Đinh Hợi (2007). Đảng viên ĐCSVN (Huy hiệu 30+40 năm tuổi Đảng), Sĩ quan Thông tin QĐNDVN, Thương binh 4/4. Chiến đấu tại chiến trường miền Nam (1968–1975) và bảo vệ biên giới phía Bắc (1978–1979). Huân chương Kháng chiến chống Mỹ hạng 3, 2 Huân chương Chiến sĩ Giải phóng hạng 2+3, 2 Huân chương Chiến sĩ Vẻ vang hạng 2+3, Huy hiệu Chiến dịch Hồ Chí Minh 1975.",
+      "birth": "04/4 Mậu Tý (1948)",
+      "gen": 5,
+      "gender": "male",
+      "hometown": "Thôn Nam Giang, xã Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "huu-mau",
+      "name": "Ông Nguyễn Hữu Mậu (Nguyễn Cảnh Mậu)",
+      "parentId": "huu-luong",
+      "rank": "Bát Lang (Con thứ 6 bà Lục)",
+      "spouses": [
+        {
+          "bio": "Đảng viên ĐCSVN, Cử nhân Kế toán ĐH Kinh tế - Viện ĐH Mở Hà Nội, Kế toán Kho bạc Nhà nước huyện Thạch Hà, Kỷ niệm chương vì sự nghiệp Tài chính.",
+          "birth": "28/7 Bính Thân (1956)",
+          "hometown": "Con gái thứ 6 ông Trần Thọ Bính (Cố Huyền) & bà Đinh Thị Hòe, xóm Hương Đình, Quang Lộc, Can Lộc",
+          "name": "Bà Trần Thị Quỳnh",
+          "role": "Chính thất"
+        }
+      ]
+    },
+    {
+      "bio": "Giáo viên tiểu học. Lấy ông Nguyễn Duy Anh (cán bộ kỹ thuật Mỏ Apatit Lào Cai, quê Tam Quang, Vũ Thư, Thái Bình). Sinh con gái Nguyễn Thị Hương (1989).",
+      "birth": "Canh Dần (1950)",
+      "gen": 5,
+      "gender": "female",
+      "hometown": "Phường Pom Hán, TX Cam Đường, tỉnh Lào Cai",
+      "id": "thi-sen",
+      "name": "Bà Nguyễn Thị Sen",
+      "parentId": "huu-luong",
+      "rank": "Con gái đầu (Con bà Lục)",
+      "spouses": [
+        {
+          "hometown": "Xã Tam Quang, Vũ Thư, Thái Bình (trú tại P. Pom Hán, Lào Cai)",
+          "name": "Ông Nguyễn Duy Anh",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Thanh niên xung phong chống Mỹ, học Trung cấp Muối Đồ Sơn (1975), công tác tại Đông Xoài. Lấy ông Trần Anh Thời (Sĩ quan cấp tá QĐNDVN, quê Quảng Trị). Sinh con trai Trần Anh Tý (1992).",
+      "birth": "30/10 Nhâm Thìn (1952)",
+      "gen": 5,
+      "gender": "female",
+      "hometown": "Số 152 Tổ 4, KP 3, Long Bình Tân, TP Biên Hòa, Đồng Nai",
+      "id": "thi-dan",
+      "name": "Bà Nguyễn Thị Dần",
+      "parentId": "huu-luong",
+      "rank": "Con gái thứ 2 (Con bà Lục)",
+      "spouses": [
+        {
+          "hometown": "Tỉnh Quảng Trị (trú tại TP Biên Hòa, Đồng Nai)",
+          "name": "Ông Trần Anh Thời",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Kết hôn lần đầu với ông Nguyễn Công Phúc (xóm Đan Trung, Thạch Long; mất năm 1954), sinh Nguyễn Công Đào và Nguyễn Thị Mai. Năm 1959 tái giá với thầy giáo Phan Đình Hạnh (xóm Xuân Tình, Hộ Độ, Lộc Hà), sinh 2 trai (Kỹ sư Phan Đình Hùng - 1960, Bác sĩ Phan Đình Dũng) và 2 gái (Phan Thị Tuyết, Phan Thị Nguyệt).",
+      "birth": "Nhâm Thân (1932)",
+      "gen": 5,
+      "gender": "female",
+      "hometown": "Xóm Đan Trung, Thạch Long / Xã Hộ Độ, Lộc Hà, Hà Tĩnh",
+      "id": "thi-nhung-4",
+      "name": "Bà Nguyễn Thị Nhung",
+      "parentId": "huu-dong-4",
+      "rank": "Con gái thứ 1",
+      "spouses": [
+        {
+          "death": "1954",
+          "hometown": "Xóm Đan Trung, Thạch Long, Thạch Hà",
+          "name": "Ông Nguyễn Công Phúc",
+          "role": "Chồng đầu"
+        },
+        {
+          "hometown": "Xóm Xuân Tình, xã Hộ Độ, Lộc Hà, Hà Tĩnh",
+          "name": "Ông Phan Đình Hạnh",
+          "role": "Chồng kế"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai đầu ông Hữu Đống, tác giả chấp bút Lời tựa và biên soạn Gia phả năm 1981–1982. Tốt nghiệp cấp III năm 1954, đỗ đầu trường Trung cấp Sư phạm Quảng Bình (1958), Phó chủ nhiệm HTX May mặc xã Thạch Long; giỏi thơ phú, câu đối, văn điếu. Sinh 2 trai, 2 gái.",
+      "birth": "Ất Hợi (1935)",
+      "death": "11/01 Bính Tý (1996) • Thọ 62 tuổi",
+      "gen": 5,
+      "gender": "male",
+      "grave": "Nghĩa trang gia đình xứ Chợ Cọi (ốp lát khắc bia 1/2001)",
+      "hometown": "Thôn Nam Giang, xã Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "huu-nam",
+      "name": "Ông Nguyễn Hữu Nam",
+      "parentId": "huu-dong-4",
+      "rank": "Nhất Nam",
+      "spouses": [
+        {
+          "bio": "Hội viên Hội Bảo Thọ, xã viên HTX May mặc xã Thạch Long.",
+          "birth": "15/01 Đinh Sửu (1937)",
+          "hometown": "Con gái đầu ông Trần Văn Bách, cháu nội Cố Bát Xu, làng Gia Hanh, Nhân Lộc, Can Lộc",
+          "name": "Bà Trần Thị Liên",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 2 ông Hữu Đống. Kế toán tổng hợp Lâm trường Hương Sơn (1960), Trưởng phòng Kế hoạch & Quản đốc phân xưởng cơ khí Lâm trường Đông Hiếu, Nghệ An (1969), Kế toán trưởng Xưởng cơ khí 3/2 Thanh Hóa (1976), nghỉ hưu năm 1988. Huân chương Kháng chiến chống Mỹ hạng Nhất. Sinh 2 trai, 2 gái.",
+      "birth": "12/6 Đinh Sửu (1937)",
+      "gen": 5,
+      "gender": "male",
+      "hometown": "Xã Nghĩa Quang, huyện Nghĩa Đàn, tỉnh Nghệ An",
+      "id": "huu-hanh",
+      "name": "Ông Nguyễn Hữu Hạnh",
+      "parentId": "huu-dong-4",
+      "rank": "Nhị Nam",
+      "spouses": [
+        {
+          "bio": "Công tác cùng đơn vị với chồng đến khi nghỉ hưu, Huân chương Kháng chiến chống Mỹ hạng III.",
+          "birth": "10/10 Quý Mùi (1943)",
+          "hometown": "Con gái thứ nhất ông Trương Hữu Đài & bà Phan Thị Thành, xứ Trì Khê, Thạch Sơn, Thạch Hà",
+          "name": "Bà Trương Thị Xuân",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Lấy ông Hồ Xuân Khởi. Sinh 2 trai (Hồ Xuân Hùng - 1968, Kỹ sư/Phó GĐ Sở TNMT Ninh Thuận; Hồ Xuân Đông) và 3 gái (Hồ Thị Xuân - 1962, Trưởng phòng Sở TNMT Ninh Thuận; Hồ Thị Hương; Hồ Thị Phương).",
+      "birth": "Canh Thìn (1940)",
+      "gen": 5,
+      "gender": "female",
+      "hometown": "Làng Thái Thượng, xã Thạch Lâm, Thạch Hà, Hà Tĩnh",
+      "id": "thi-sam",
+      "name": "Bà Nguyễn Thị Sâm",
+      "parentId": "huu-dong-4",
+      "rank": "Con gái thứ 2",
+      "spouses": [
+        {
+          "hometown": "Làng Thái Thượng, xã Thạch Lâm, Thạch Hà, Hà Tĩnh",
+          "name": "Ông Hồ Xuân Khởi",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 3 ông Hữu Đống, mất năm 4 tuổi.",
+      "birth": "Quý Mùi (1943)",
+      "death": "Đinh Hợi (1947) • Thọ 4 tuổi",
+      "gen": 5,
+      "gender": "male",
+      "grave": "Nghĩa trang gia đình xứ Chợ Cọi",
+      "id": "huu-dao",
+      "name": "Ông Nguyễn Hữu Đào",
+      "parentId": "huu-dong-4",
+      "rank": "Tam Nam",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Con thứ 7 ông Hữu Đống, mất năm 2 tuổi.",
+      "birth": "Ất Dậu (1945)",
+      "death": "Đinh Hợi (1947) • Thọ 2 tuổi",
+      "gen": 5,
+      "gender": "female",
+      "grave": "Nghĩa trang gia đình xứ Chợ Cọi",
+      "id": "thi-nho",
+      "name": "Bà Nguyễn Thị Nhỏ",
+      "parentId": "huu-dong-4",
+      "rank": "Con gái thứ 3",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Con trai thứ 4 ông Hữu Đống. Tốt nghiệp Đại học Lâm nghiệp (1975) và ở lại làm Giảng viên trường ĐH Lâm nghiệp Hà Nội; năm 1993 làm Kế toán trưởng Công ty Lâm sản TP Vinh (Nghệ An), nghỉ hưu năm 2005. Huân chương Kháng chiến chống Mỹ hạng 3. Sinh 2 trai, 1 gái.",
+      "birth": "15/01 Canh Dần (1950)",
+      "gen": 5,
+      "gender": "male",
+      "hometown": "Khối phố Tân Tiến, Phường Hưng Nguyên, TP Vinh, Nghệ An",
+      "id": "huu-cat",
+      "name": "Ông Nguyễn Hữu Cát",
+      "parentId": "huu-dong-4",
+      "rank": "Tam Lang (Con trai thứ 4)",
+      "spouses": [
+        {
+          "bio": "Tốt nghiệp ĐH Sư phạm Vinh, giáo viên THCS trường Cửa Nam đến khi nghỉ hưu.",
+          "birth": "01/03 Ất Mùi (1955)",
+          "hometown": "Con gái thứ 2 ông Nguyễn Mạnh Tôn & bà Trần Thị Song, xã Đức Ninh, Đức Thọ, Hà Tĩnh",
+          "name": "Bà Nguyễn Thị Hoa",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai đầu ông Hữu Toàn & bà Phan Thị Thục. Bộ đội chiến trường B chống Mỹ, Trung cấp Y tế, công tác tại Khoa Ngoại BV tỉnh Lào Cai từ 1979 đến khi nghỉ hưu. Huân chương Kháng chiến chống Mỹ hạng 3, Huân chương Chiến sĩ Giải phóng hạng 2+3, Huân chương Chiến sĩ Vẻ vang hạng 2+3.",
+      "birth": "24/5 Kỷ Sửu (1949)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Tổ 12, Phường Cốc Lếu, TP Lào Cai, tỉnh Lào Cai",
+      "id": "huu-tan",
+      "name": "Ông Nguyễn Hữu Tân",
+      "parentId": "huu-toan",
+      "rank": "Nhất Lang",
+      "spouses": [
+        {
+          "bio": "Kế toán Sở Thương mại tỉnh Lào Cai nghỉ hưu, Kỷ niệm chương vì sự nghiệp Thương mại & Du lịch.",
+          "birth": "07/8 Bính Thân (1956)",
+          "hometown": "Con gái thứ 7 cụ Đinh Ngọc Quyến & bà Lưu Thị Lụa, Văn Lâm, Ninh Hải, Hoa Lư, Ninh Bình",
+          "name": "Bà Đinh Thị Lan",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 2 ông Hữu Toàn & bà Phan Thị Thục. Đảng viên ĐCSVN, Kỹ sư Cơ khí, Phó phòng An toàn lao động Nhà máy tuyển quặng Mỏ Apatit Lào Cai nghỉ hưu. Huân chương Kháng chiến chống Mỹ hạng 3.",
+      "birth": "01/6 Nhâm Thìn (1952)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Tổ 15, Phường Pom Hán, TX Cam Đường, Lào Cai",
+      "id": "huu-hung-6",
+      "name": "Ông Nguyễn Hữu Hùng",
+      "parentId": "huu-toan",
+      "rank": "Nhị Lang",
+      "spouses": [
+        {
+          "bio": "Đảng viên ĐCSVN, Y sĩ Khoa Sản Bệnh viện Mỏ Apatit Lào Cai nghỉ hưu.",
+          "birth": "04/9 Kỷ Hợi (1959)",
+          "hometown": "Con gái thứ 4 ông Vũ Đức Môn & bà Nguyễn Thị Tập, Giao Tiên, Xuân Thủy, Nam Định",
+          "name": "Bà Vũ Thị Phương",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 3 ông Hữu Toàn (con đầu bà Nguyễn Thị Đích). Đảng viên ĐCSVN, tốt nghiệp Đại học An ninh, Sĩ quan Công an nhân dân (Phòng Ngoại vụ, Công an tỉnh Hà Tây cũ).",
+      "birth": "01/9 Tân Hợi (1971)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Phố Chùa Trì, TX Sơn Tây, TP Hà Nội",
+      "id": "huu-quyet",
+      "name": "Ông Nguyễn Hữu Quyết",
+      "parentId": "huu-toan",
+      "rank": "Tam Lang",
+      "spouses": [
+        {
+          "bio": "Đảng viên ĐCSVN, Cao đẳng Kỹ thuật Thủy lợi, công tác tại Công ty khai thác nước thủy lợi TX Sơn Tây.",
+          "birth": "07/8 Bính Thìn (1976)",
+          "hometown": "Con gái đầu ông Phạm Văn Vĩ, dốc Ngữ, P. Lê Lợi, TX Sơn Tây",
+          "name": "Bà Phạm Thị Giang",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Giáo viên tiểu học. Lấy ông Nguyễn Viết Ba. Sinh 2 trai (Nguyễn Viết Phi, Nguyễn Viết Phước) và 1 gái (Nguyễn Thị Phúc).",
+      "birth": "Mậu Tuất (1958)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Thôn 3, xã Thạch Minh, Thạch Hà, Hà Tĩnh",
+      "id": "thi-huong-6",
+      "name": "Bà Nguyễn Thị Hường",
+      "parentId": "huu-co",
+      "rank": "Trưởng Nữ",
+      "spouses": [
+        {
+          "hometown": "Thôn 3, xã Thạch Minh, Thạch Hà, Hà Tĩnh",
+          "name": "Ông Nguyễn Viết Ba",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Mất nhỏ năm 1961.",
+      "birth": "Canh Tý (1960)",
+      "death": "Tân Sửu (1961)",
+      "gen": 6,
+      "gender": "male",
+      "grave": "Bệnh viện Chu Lễ, Hương Khê, Hà Tĩnh",
+      "id": "huu-trung-6",
+      "name": "Ông Nguyễn Hữu Trung",
+      "parentId": "huu-co",
+      "rank": "Con trai thứ 2",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Mất nhỏ.",
+      "birth": "Giáp Thìn (1964)",
+      "gen": 6,
+      "gender": "male",
+      "grave": "Thôn 5, xã Thạch Minh, Thạch Hà, Hà Tĩnh",
+      "id": "huu-thanh-6",
+      "name": "Ông Nguyễn Hữu Thành",
+      "parentId": "huu-co",
+      "rank": "Con trai thứ 3",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Con trai thứ 4 ông Hữu Cơ. Bộ đội nghĩa vụ bảo vệ biên giới phía Bắc; năm 1990 vào lập nghiệp tại Thôn 5, Lâm Hà, Lâm Đồng.",
+      "birth": "20/1 Bính Ngọ (1966)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Thôn 5, xã Gia Lâm, huyện Lâm Hà, Lâm Đồng",
+      "id": "huu-dung-6",
+      "name": "Ông Nguyễn Hữu Dũng",
+      "parentId": "huu-co",
+      "rank": "Nhất Lang",
+      "spouses": [
+        {
+          "bio": "Đại biểu HĐND xã Lâm Hà (2004–2011), Ủy viên BCH Phụ nữ xã Lâm Hà.",
+          "birth": "10/8 Bính Ngọ (1966)",
+          "hometown": "Con gái thứ 4 ông Nguyễn Văn Dương & bà Nguyễn Thị Lân, Thôn 6, Thạch Minh, Thạch Hà",
+          "name": "Bà Nguyễn Thị Phương",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Trung cấp Kế toán, cán bộ Chi cục Thuế Lâm Hà. Lấy ông Trần Chỉnh Cảnh (quê Thạch Minh, Thạch Hà). Sinh Trần Thị Thủy, Trần Tuấn Dinh.",
+      "birth": "Mậu Thân (1968)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "TT Đinh Văn, huyện Lâm Hà, Lâm Đồng",
+      "id": "thi-hai-6",
+      "name": "Bà Nguyễn Thị Hải",
+      "parentId": "huu-co",
+      "rank": "Con gái thứ 5",
+      "spouses": [
+        {
+          "hometown": "Xóm 7, Thạch Minh, Thạch Hà (trú tại TT Đinh Văn, Lâm Hà, Lâm Đồng)",
+          "name": "Ông Trần Chỉnh Cảnh",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Lấy ông Lương Văn Đồng (quê Hán Quảng, Quế Võ, Bắc Ninh). Sinh Lương Văn Thắng, Nguyễn Thị Thu.",
+      "birth": "Tân Hợi (1971)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Thôn Quang Trung I, xã Gia Lâm, huyện Lâm Hà, Lâm Đồng",
+      "id": "thi-lam-6",
+      "name": "Bà Nguyễn Thị Lam",
+      "parentId": "huu-co",
+      "rank": "Con gái thứ 6",
+      "spouses": [
+        {
+          "hometown": "Làng Thị Thôn, Hán Quảng, Quế Võ, Bắc Ninh",
+          "name": "Ông Lương Văn Đồng",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai út ông Hữu Cơ. Lái xe ô tô và kinh doanh hàng kim khí tại TT Nam Ban, Lâm Hà, Lâm Đồng.",
+      "birth": "12/8 Giáp Dần (1974)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Khu Thăng Long, TT Nam Ban, huyện Lâm Hà, Lâm Đồng",
+      "id": "huu-hoang-6",
+      "name": "Ông Nguyễn Hữu Hoàng",
+      "parentId": "huu-co",
+      "rank": "Nhị Lang",
+      "spouses": [
+        {
+          "bio": "Cao đẳng Sư phạm, giáo viên tại Nam Ban, Lâm Hà, Lâm Đồng.",
+          "birth": "Mậu Ngọ (1978)",
+          "hometown": "Con gái thứ 3 ông Nguyễn Trọng Sửu & bà Nguyễn Thị Hồng, Phúc Sơn, Anh Sơn, Nghệ An",
+          "name": "Bà Nguyễn Thị Trà",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Y sĩ Khoa Sản Bệnh viện Đa khoa TP Lào Cai. Lấy ông Nguyễn Tiến Thượng (cán bộ Chi cục Thuế TP Lào Cai, quê Ý Yên, Nam Định). Sinh con trai Nguyễn Thành Tiến (1993).",
+      "birth": "24/04 Đinh Mùi (1967)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Phường Duyên Hải, TP Lào Cai",
+      "id": "thi-ha-6",
+      "name": "Bà Nguyễn Thị Hà",
+      "parentId": "huu-tung",
+      "rank": "Trưởng Nữ",
+      "spouses": [
+        {
+          "hometown": "Ý Yên, Nam Định (trú tại P. Duyên Hải, TP Lào Cai)",
+          "name": "Ông Nguyễn Tiến Thượng",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai đầu ông Hữu Tùng. Đảng viên ĐCSVN, Kỹ sư Khoa Tín hiệu Đường sắt Việt Nam; từng công tác tại Tuy Hòa (Phú Yên), Nha Trang (Khánh Hòa), Ninh Thuận, Bình Thuận, Sài Gòn, nay công tác tại Tổng công ty Đường sắt Việt Nam.",
+      "birth": "21/02 Kỷ Dậu (08/03/1969 DL)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Hà Nội / Tổng công ty Đường sắt Việt Nam",
+      "id": "huu-long-6",
+      "name": "Ông Nguyễn Hữu Long",
+      "parentId": "huu-tung",
+      "rank": "Nhất Lang",
+      "spouses": [
+        {
+          "bio": "Tốt nghiệp Cao đẳng Sư phạm Nha Trang, kết hôn năm 2005 (hiện đã ly dị).",
+          "birth": "17/7 Kỷ Mùi (1979)",
+          "hometown": "Con gái ông Nguyễn Thái Bảo, Đại Lộc, Quảng Nam; trú tại 27A Đường Nhà Ga, P. II, TP Tuy Hòa, Phú Yên",
+          "name": "Bà Nguyễn Thị Hạc",
+          "role": "Vợ (đã ly dị)"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 2 ông Hữu Tùng. Tốt nghiệp Trung cấp Kế toán Tài chính, cán bộ vật tư ngành đường sắt Mỏ Apatit Lào Cai.",
+      "birth": "13/02 Nhâm Tý (1972)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Khu tập thể Dược, TX Cam Đường, tỉnh Lào Cai",
+      "id": "huu-trong-6",
+      "name": "Ông Nguyễn Hữu Trọng",
+      "parentId": "huu-tung",
+      "rank": "Nhị Lang",
+      "spouses": [
+        {
+          "bio": "Đảng viên ĐCSVN, Cử nhân Kế toán ĐH Kinh tế, công tác tại Cục Thuế tỉnh Lào Cai.",
+          "birth": "Mậu Ngọ (1978)",
+          "hometown": "Con gái đầu ông Dương Đình Phà & bà Đinh Thị Quỳnh, Ngô Quyền, Hải Dương / TT Lục Yên, Yên Bái",
+          "name": "Bà Dương Thị Thủy",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Sinh và mất năm 1968.",
+      "birth": "Mậu Thân (1968)",
+      "death": "30/4 Mậu Thân (1968)",
+      "gen": 6,
+      "gender": "male",
+      "grave": "Nghĩa địa xã Thạch Xuân",
+      "id": "huu-qua-6",
+      "name": "Ông Nguyễn Hữu Qua",
+      "parentId": "huu-bach",
+      "rank": "Trai đầu",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Con trai thứ 2 ông Hữu Bách. Đảng viên ĐCSVN, tốt nghiệp Đại học Luật Hà Nội; Đảng ủy viên, Đại biểu HĐND, Phó Chủ tịch phường Bắc Hà nhiệm kỳ 2004–2011.",
+      "birth": "15/9 Kỷ Dậu (1969)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Khối phố 12, Phường Bắc Hà, TP Hà Tĩnh",
+      "id": "huu-quynh",
+      "name": "Ông Nguyễn Hữu Quỳnh (Nguyễn Mạnh Quỳnh)",
+      "parentId": "huu-bach",
+      "rank": "Nhất Lang",
+      "spouses": [
+        {
+          "bio": "Kinh doanh tạp hóa.",
+          "birth": "Tân Hợi (1971)",
+          "hometown": "Con gái ông Nguyễn Văn Lục, KP Thành Đông, P. Tân Giang, TP Hà Tĩnh",
+          "name": "Bà Nguyễn Thị Xuân",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Tốt nghiệp Trung cấp Kinh tế, chủ Doanh nghiệp tư nhân Tố Nga, Ủy viên BCH Trung ương Hội Sinh vật cảnh Việt Nam khóa 4 (2007–2011). Lấy ông Trần Thành Chung (quê P. Hồng Sơn, TP Vinh). Sinh 2 gái: Trần Thị Thủy Tiên (30/08/1994), Trần Thị Ngân Hà (04/8/2003).",
+      "birth": "05/9 Tân Hợi (1971)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Khối phố 6, Phường Nam Hà, TP Hà Tĩnh",
+      "id": "thi-to-nga-bach",
+      "name": "Bà Nguyễn Thị Tố Nga",
+      "parentId": "huu-bach",
+      "rank": "Con gái đầu",
+      "spouses": [
+        {
+          "hometown": "Con ông Trần Hùng Bính & bà Nguyễn Thị Cảnh, P. Hồng Sơn, TP Vinh, Nghệ An",
+          "name": "Ông Trần Thành Chung",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Tốt nghiệp ĐH Sư phạm Khoa Tiếng Anh, giáo viên THCS. Lấy ông Đặng Tự Hào (Kỹ sư BCVT, Trưởng phòng Kỹ thuật Bưu điện tỉnh Hà Tĩnh). Sinh con gái Đặng Thị Tuyết Nhi (2000).",
+      "birth": "15/4 Bính Thìn (1976)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Khối phố 24, Phường Nguyễn Du, TP Hà Tĩnh",
+      "id": "thi-bich-hang",
+      "name": "Bà Nguyễn Thị Bích Hằng",
+      "parentId": "huu-bach",
+      "rank": "Con gái thứ 2",
+      "spouses": [
+        {
+          "hometown": "Con ông Đặng Văn Tân & bà Trần Thị Toàn, xã Thạch Tiến, Thạch Hà",
+          "name": "Ông Đặng Tự Hào",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 3 của ông Hữu Bách.",
+      "birth": "20/03 Tân Mùi (1991)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Phường Bắc Hà, TP Hà Tĩnh",
+      "id": "huu-giao",
+      "name": "Ông Nguyễn Hữu Giao (Hữu Đạt)",
+      "parentId": "huu-bach",
+      "rank": "Nhị Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Lấy ông Nguyễn Trung Thanh. Sinh 3 con trai: Nguyễn Trung Đức (1992), Nguyễn Trung Hạnh (1995), Nguyễn Trung Tài (2001).",
+      "birth": "20/3 Canh Tuất (1970)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Xóm Nam Giang, Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "thi-thuy-dan",
+      "name": "Bà Nguyễn Thị Thủy",
+      "parentId": "huu-dan",
+      "rank": "Con gái đầu",
+      "spouses": [
+        {
+          "hometown": "Xóm Nam Giang, Thạch Long, Thạch Hà, Hà Tĩnh",
+          "name": "Ông Nguyễn Trung Thanh",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Cao đẳng Sư phạm, Hiệu phó Trường Mầm non Thạch Minh. Lấy ông Nguyễn Phi Trưng (Kỹ sư Nông nghiệp, Bí thư Đảng ủy xã Thạch Long). Sinh 2 gái: Nguyễn Thị Khánh Hòa (14/4/1994), Nguyễn Thị Khánh Linh (14/12/1996).",
+      "birth": "02/12 Quý Sửu (1973)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Thôn Gia Ngại, Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "thi-hong-gam",
+      "name": "Bà Nguyễn Thị Hồng Gấm",
+      "parentId": "huu-dan",
+      "rank": "Con gái thứ 2",
+      "spouses": [
+        {
+          "hometown": "Thôn Gia Ngại, Thạch Long, Thạch Hà, Hà Tĩnh",
+          "name": "Ông Nguyễn Phi Trưng",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Công nhân KCN tỉnh Đồng Nai. Lấy ông Nguyễn Đình Hy (quê Đức Ninh, Đức Thọ, Hà Tĩnh), sinh 1 con trai đầu.",
+      "birth": "04/11 Ất Mão (1975)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Tổ 16 KP 5, P. Trảng Dài, TP Biên Hòa, Đồng Nai",
+      "id": "thi-theu",
+      "name": "Bà Nguyễn Thị Thêu",
+      "parentId": "huu-dan",
+      "rank": "Con gái thứ 3",
+      "spouses": [
+        {
+          "hometown": "Họ Yên Phúc, xứ Thọ Ninh, Đức Ninh, Đức Thọ, Hà Tĩnh",
+          "name": "Ông Nguyễn Đình Hy",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai trưởng ông Hữu Đàn. Tốt nghiệp cấp III, học lái máy tại Trường Trung cấp Cơ giới Bộ Xây dựng, nghề lái máy.",
+      "birth": "09/4 Đinh Tỵ (1977)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Thôn Nam Giang, xã Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "huu-vu",
+      "name": "Ông Nguyễn Hữu Vũ",
+      "parentId": "huu-dan",
+      "rank": "Nhất Lang",
+      "spouses": [
+        {
+          "birth": "02/02 Tân Dậu (1981)",
+          "hometown": "Con gái đầu ông Trần Hữu Quang & bà Nguyễn Thị Dung, Thôn Tân Tiến, Trường Lộc, Can Lộc",
+          "name": "Bà Trần Thị Hiền",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "birth": "15/11 Kỷ Mùi (1979)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "thi-bao",
+      "name": "Bà Nguyễn Thị Bảo",
+      "parentId": "huu-dan",
+      "rank": "Con gái thứ 4",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "19/9 Nhâm Tuất (1982)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "thi-tuyet-dan",
+      "name": "Bà Nguyễn Thị Tuyết",
+      "parentId": "huu-dan",
+      "rank": "Con gái thứ 5",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Con trai đầu ông Hữu Lý. Đảng viên ĐCSVN, Kỹ sư Hóa ĐH Bách khoa Hà Nội, Trưởng phòng Kỹ thuật CKS Mỏ Apatit Lào Cai.",
+      "birth": "10/12 Giáp Dần (1974)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Phường Bắc Lệnh, TX Cam Đường, TP Lào Cai",
+      "id": "huu-phong",
+      "name": "Ông Nguyễn Hữu Phong",
+      "parentId": "huu-ly",
+      "rank": "Nhất Lang",
+      "spouses": [
+        {
+          "bio": "Tốt nghiệp ĐH Y khoa Thái Nguyên, Bác sĩ Khoa Nhi Bệnh viện Đa khoa số 2 TP Lào Cai.",
+          "birth": "04/12 Đinh Tỵ (1977)",
+          "hometown": "Con gái thứ nhất ông Vũ Thanh Thử & bà Lê Thị Hiền Lương, Kiến Xương, Thái Bình / Bắc Lệnh, Lào Cai",
+          "name": "Bà Vũ Thị Thủy",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Tốt nghiệp Khoa Kế toán ĐH Kinh tế Quốc dân, công tác tại Cục Kiểm định An toàn lao động phía Bắc - Bộ Công nghiệp. Lấy ông Nguyễn Đăng Tùng (sinh 1974, Phó GĐ Công ty TNHH Bao Bì, quê Triệu Sơn, Thanh Hóa).",
+      "birth": "14/8 Đinh Tỵ (1977)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Kho Cảng, Quận Ba Đình, TP Hà Nội",
+      "id": "thi-hong-van",
+      "name": "Bà Nguyễn Thị Hồng Vân",
+      "parentId": "huu-ly",
+      "rank": "Con gái thứ 2",
+      "spouses": [
+        {
+          "birth": "1974",
+          "hometown": "Triệu Sơn, Thanh Hóa (trú tại Ba Đình, Hà Nội)",
+          "name": "Ông Nguyễn Đăng Tùng",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Sống cùng bố mẹ và anh chị tại Lào Cai.",
+      "birth": "10/10 Nhâm Tuất (1982)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Phường Pom Hán, TX Cam Đường, TP Lào Cai",
+      "id": "thi-binh-ly",
+      "name": "Bà Nguyễn Thị Bình (Thị Huyền)",
+      "parentId": "huu-ly",
+      "rank": "Con gái thứ 3",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Đảng viên ĐCSVN, tốt nghiệp Kế toán Học viện Tài chính Hà Nội, cán bộ Kho bạc Nhà nước Hà Tĩnh.",
+      "birth": "22/12 Canh Thân (1980)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Hà Tĩnh",
+      "id": "thi-lien-huong",
+      "name": "Bà Nguyễn Thị Liên Hương",
+      "parentId": "huu-mau",
+      "rank": "Con gái đầu",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Con trai trưởng ông Hữu Mậu. Tốt nghiệp Khoa Kế toán Đại học Kinh tế.",
+      "birth": "30/10 Giáp Tý (1984)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Thạch Long, Thạch Hà, Hà Tĩnh",
+      "id": "huu-bac",
+      "name": "Ông Nguyễn Hữu Bắc (Nguyễn Phương Bắc)",
+      "parentId": "huu-mau",
+      "rank": "Nhất Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Mất tại Bệnh viện Can Lộc năm 1988.",
+      "birth": "1988",
+      "death": "02/8 Mậu Thìn (1988)",
+      "gen": 6,
+      "gender": "female",
+      "id": "huu-thi-do-mau",
+      "name": "Nguyễn Hữu Thị Đỏ",
+      "parentId": "huu-mau",
+      "rank": "Con út",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Con trai đầu ông Hữu Nam. Đảng viên ĐCSVN, Kỹ sư Khoa Kinh tế ĐH Lâm nghiệp; Phó GĐ Lâm trường Gia Nghĩa (Đắk Nông, 1988), từ 1992 chuyển về Sở Lâm nghiệp Hà Tĩnh, giữ chức Phó Chi cục trưởng Chi cục Lâm nghiệp (Sở NN&PTNT Hà Tĩnh).",
+      "birth": "15/8 Mậu Tuất (1958)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Hà Tĩnh",
+      "id": "huu-truc",
+      "name": "Ông Nguyễn Hữu Trúc (Nguyễn Thanh Trúc)",
+      "parentId": "huu-nam",
+      "rank": "Nhất Lang",
+      "spouses": [
+        {
+          "bio": "Đảng viên ĐCSVN, Trung cấp Sư phạm, Hiệu phó Trường Tiểu học xã Thạch Sơn đến khi nghỉ hưu.",
+          "birth": "02/6 Đinh Dậu (1957)",
+          "hometown": "Con gái đầu ông bà Nguyễn Phi Tuệ, Thôn Kim Đội, xã Thạch Kim, Thạch Hà, Hà Tĩnh",
+          "name": "Bà Nguyễn Thị Lan",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 2 ông Hữu Nam. Kỹ sư Khoa Lắp đặt máy, Đại học Bách khoa Hà Nội.",
+      "birth": "Canh Tý (1960)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Thạch Hà, Hà Tĩnh",
+      "id": "huu-ngoc",
+      "name": "Ông Nguyễn Hữu Ngọc (Nguyễn Kim Ngọc)",
+      "parentId": "huu-nam",
+      "rank": "Nhị Lang",
+      "spouses": [
+        {
+          "bio": "Nhập ngũ QĐNDVN đơn vị Quân khu 4 thời chống Mỹ; sau năm 1975 học Y sĩ và công tác tại Khoa Sản Bệnh viện Thạch Hà đến khi nghỉ hưu.",
+          "birth": "19/9 Tân Sửu (1961)",
+          "hometown": "Con gái út ông Võ Tỏ Tương, xóm Liên Nhật, xã Thạch Hạ, TP Hà Tĩnh",
+          "name": "Bà Võ Thị Thư",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Đại học Sư phạm, Hiệu phó Trường Tiểu học xã Kỳ Tân. Lấy ông Dương Thanh Hòa (Kỹ sư, cán bộ huyện Kỳ Anh, quê Kỳ Lợi). Sinh 2 gái: Dương Thị Hà Anh (1996), Dương Thị Trà My.",
+      "birth": "15/8 Mậu Thân (1968)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Thị trấn Kỳ Anh, tỉnh Hà Tĩnh",
+      "id": "thi-cam-tu",
+      "name": "Bà Nguyễn Thị Cẩm Tú",
+      "parentId": "huu-nam",
+      "rank": "Con gái đầu",
+      "spouses": [
+        {
+          "hometown": "Kỳ Lợi, Kỳ Anh (trú tại TT Kỳ Anh, Hà Tĩnh)",
+          "name": "Ông Dương Thanh Hòa",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Sinh ngày 28/7, mất ngày 29/8 năm Giáp Dần 1974.",
+      "death": "29/8 Giáp Dần (1974)",
+      "gen": 6,
+      "gender": "female",
+      "grave": "Nghĩa trang gia đình xứ Chợ Cọi (xây ốp lát khắc bia 1/2001)",
+      "id": "thi-tho",
+      "name": "Bà Nguyễn Thị Thơ",
+      "parentId": "huu-nam",
+      "rank": "Con gái thứ 2",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Con trai đầu ông Hữu Hạnh. Tốt nghiệp THPT, mở xưởng mộc và sinh sống tại xã Nghĩa Quang, huyện Nghĩa Đàn, Nghệ An.",
+      "birth": "24/3 Bính Thìn (1966)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Xã Nghĩa Quang, huyện Nghĩa Đàn, tỉnh Nghệ An",
+      "id": "huu-dang",
+      "name": "Ông Nguyễn Hữu Đăng (Nguyễn Hải Đăng)",
+      "parentId": "huu-hanh",
+      "rank": "Nhất Lang",
+      "spouses": [
+        {
+          "bio": "Cùng chồng mở xưởng mộc tại Nghĩa Quang, Nghĩa Đàn, Nghệ An.",
+          "birth": "01/5 Mậu Thân (1968)",
+          "hometown": "Con gái ông Nguyễn Lam Sơn & bà Nguyễn Thị Tùng, Thanh Chương, Nghệ An",
+          "name": "Bà Nguyễn Thị Hằng",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Lấy ông Nguyễn Ngọc Quang (sinh 1965). Sinh 2 trai: Nguyễn Anh Tuấn (1989), Nguyễn Thanh Tài (1993).",
+      "birth": "01/06 Mậu Thân (1968)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "Khối phố Quyết Thắng, TT Thái Hòa, Nghệ An",
+      "id": "thi-minh-anh",
+      "name": "Bà Nguyễn Thị Minh Anh",
+      "parentId": "huu-hanh",
+      "rank": "Con gái thứ 1",
+      "spouses": [
+        {
+          "birth": "1965",
+          "hometown": "TT Thái Hòa, Nghệ An",
+          "name": "Ông Nguyễn Ngọc Quang",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Lấy ông Võ Huy Châu (quê Đức Thọ, Hà Tĩnh; chuyển ra Hà Nội sinh sống). Sinh Võ Thị Cẩm Vân (1993), Võ Huy Hoàng (1995).",
+      "birth": "18/9 Canh Tý (1970)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "TT Thái Hòa, Nghệ An / TP Hà Nội",
+      "id": "thi-hoa-6",
+      "name": "Bà Nguyễn Thị Hòa",
+      "parentId": "huu-hanh",
+      "rank": "Con gái thứ 2",
+      "spouses": [
+        {
+          "hometown": "Đức Thọ, Hà Tĩnh (trú tại Hà Nội)",
+          "name": "Ông Võ Huy Châu",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 2 ông Hữu Hạnh. Tốt nghiệp THPT, học trường lái xe Bắc Giang, nghề lái xe ca.",
+      "birth": "12/11 Nhâm Tý (1972)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "Nghĩa Đàn, tỉnh Nghệ An",
+      "id": "huu-binh-6",
+      "name": "Ông Nguyễn Hữu Bình (Nguyễn Thái Bình)",
+      "parentId": "huu-hanh",
+      "rank": "Nhị Lang",
+      "spouses": [
+        {
+          "birth": "Đinh Tỵ (1977)",
+          "hometown": "Con gái ông Trần Quyết Tiến & bà Nguyễn Thị Hường, khối Tân Thắng, TT Thái Hòa, Nghĩa Đàn, Nghệ An",
+          "name": "Bà Trần Thị Nhung",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai đầu ông Hữu Cát. Tốt nghiệp Đại học Nông Lâm TP.HCM, công tác tại Công ty Xây lắp điện Miền Nam.",
+      "birth": "08/11 Tân Dậu (1981)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "TP Vinh, Nghệ An / TP Hồ Chí Minh",
+      "id": "huu-hung-cat",
+      "name": "Ông Nguyễn Hữu Hưng (Nguyễn Long Hưng)",
+      "parentId": "huu-cat",
+      "rank": "Nhất Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Con trai thứ 2 ông Hữu Cát. Tốt nghiệp Trường Đại học Kiến trúc Hà Nội.",
+      "birth": "14/4 Giáp Tý (1984)",
+      "gen": 6,
+      "gender": "male",
+      "hometown": "TP Vinh, Nghệ An / Hà Nội",
+      "id": "huu-khanh",
+      "name": "Ông Nguyễn Hữu Khánh (Nguyễn Hồng Khánh)",
+      "parentId": "huu-cat",
+      "rank": "Nhị Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Tốt nghiệp Khoa Kiểm toán Đại học Kinh tế Quốc dân.",
+      "birth": "14/5 Mậu Thìn (1988)",
+      "gen": 6,
+      "gender": "female",
+      "hometown": "TP Vinh, Nghệ An",
+      "id": "thi-thao-linh",
+      "name": "Bà Nguyễn Thị Thảo Linh",
+      "parentId": "huu-cat",
+      "rank": "Con gái thứ 3",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Con trai đầu ông Hữu Tân. Kỹ sư Khoa Quản trị Kinh doanh, Đại học Bách khoa Hà Nội.",
+      "birth": "06/2 Canh Thân (1980)",
+      "gen": 7,
+      "gender": "male",
+      "id": "huu-trung-thanh",
+      "name": "Ông Nguyễn Hữu Trung Thành",
+      "parentId": "huu-tan",
+      "rank": "Nhất Lang",
+      "spouses": [
+        {
+          "birth": "24/12 Quý Hợi (1983)",
+          "name": "Bà Trang",
+          "role": "Chính thất"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Tốt nghiệp Khoa Quản trị Kinh doanh, ĐH Kinh tế Quốc dân.",
+      "birth": "07/4 Giáp Tý (1984)",
+      "gen": 7,
+      "gender": "female",
+      "id": "thi-to-nga-tan",
+      "name": "Bà Nguyễn Thị Tố Nga",
+      "parentId": "huu-tan",
+      "rank": "Con gái thứ 2",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Tốt nghiệp Trung cấp Xăng dầu, công tác tại Mỏ Apatit Lào Cai. Lấy ông Trịnh Công Thắng (lái xe, quê Đông Hưng, Thái Bình).",
+      "birth": "02/02 Canh Thân (1980)",
+      "gen": 7,
+      "gender": "female",
+      "hometown": "Tổ 8, P. Pom Hán, TX Cam Đường, Lào Cai",
+      "id": "thi-kim-oanh",
+      "name": "Bà Nguyễn Thị Kim Oanh",
+      "parentId": "huu-hung-6",
+      "rank": "Con gái đầu",
+      "spouses": [
+        {
+          "hometown": "Hồng Châu, Đông Hưng, Thái Bình",
+          "name": "Ông Trịnh Công Thắng",
+          "role": "Chồng"
+        }
+      ],
+      "anecdotes": []
+    },
+    {
+      "bio": "Con trai thứ 2 ông Hữu Hùng. Tốt nghiệp Cao đẳng Công nghiệp Hà Nội, nghề thợ điện.",
+      "birth": "21/7 Giáp Tý (1984)",
+      "gen": 7,
+      "gender": "male",
+      "hometown": "Phường Pom Hán, TX Cam Đường, Lào Cai",
+      "id": "huu-thang",
+      "name": "Ông Nguyễn Hữu Thắng (Nguyễn Mạnh Thắng)",
+      "parentId": "huu-hung-6",
+      "rank": "Nhất Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "27/11 Kỷ Mạo (1999)",
+      "gen": 7,
+      "gender": "female",
+      "hometown": "TX Sơn Tây, TP Hà Nội",
+      "id": "thi-tuyet-nhung",
+      "name": "Bà Nguyễn Thị Tuyết Nhung",
+      "parentId": "huu-quyet",
+      "rank": "Con gái đầu",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "05/1 Kỷ Tỵ (1989)",
+      "gen": 7,
+      "gender": "male",
+      "hometown": "Lâm Hà, Lâm Đồng",
+      "id": "huu-anh-7",
+      "name": "Ông Nguyễn Hữu Ánh",
+      "parentId": "huu-dung-6",
+      "rank": "Nhất Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "10/10 Canh Ngọ (1990)",
+      "gen": 7,
+      "gender": "male",
+      "hometown": "Lâm Hà, Lâm Đồng",
+      "id": "huu-binh-7",
+      "name": "Ông Nguyễn Hữu Bình",
+      "parentId": "huu-dung-6",
+      "rank": "Nhị Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "Quý Dậu (1993)",
+      "gen": 7,
+      "gender": "male",
+      "hometown": "Lâm Hà, Lâm Đồng",
+      "id": "huu-minh-7",
+      "name": "Ông Nguyễn Hữu Minh",
+      "parentId": "huu-dung-6",
+      "rank": "Tam Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Mất tại Bệnh viện Đà Lạt.",
+      "gen": 7,
+      "gender": "female",
+      "grave": "Nghĩa địa Thôn 5, Gia Lâm, Lâm Hà, Lâm Đồng",
+      "id": "thi-do-7",
+      "name": "Nguyễn Thị Đỏ",
+      "parentId": "huu-dung-6",
+      "rank": "Con gái thứ 4",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "Canh Dần (2000)",
+      "death": "Canh Dần (2000)",
+      "gen": 7,
+      "gender": "male",
+      "grave": "Nghĩa địa Thôn 5, Gia Lâm, Lâm Hà, Lâm Đồng",
+      "id": "huu-teo-7",
+      "name": "Nguyễn Hữu Tèo",
+      "parentId": "huu-hoang-6",
+      "rank": "Con trai đầu",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "2001",
+      "gen": 7,
+      "gender": "male",
+      "hometown": "Nam Ban, Lâm Hà, Lâm Đồng",
+      "id": "huu-thach-7",
+      "name": "Ông Nguyễn Hữu Thạch (Nguyễn Bảo Thạch)",
+      "parentId": "huu-hoang-6",
+      "rank": "Nhất Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "01/7 Đinh Hợi (2007 DL)",
+      "gen": 7,
+      "gender": "female",
+      "id": "qui-linh-7",
+      "name": "Bà Nguyễn Quí Linh",
+      "parentId": "huu-long-6",
+      "rank": "Con gái đầu",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "14/11/2010 DL (Canh Dần)",
+      "gen": 7,
+      "gender": "male",
+      "id": "huu-lan-7",
+      "name": "Ông Nguyễn Hữu Lân",
+      "parentId": "huu-long-6",
+      "rank": "Nhất Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "20/10 Giáp Thân (2004)",
+      "gen": 7,
+      "gender": "male",
+      "hometown": "Lào Cai",
+      "id": "huu-duc-trong",
+      "name": "Ông Nguyễn Hữu Đức",
+      "parentId": "huu-trong-6",
+      "rank": "Nhất Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "gen": 7,
+      "gender": "female",
+      "hometown": "Lào Cai",
+      "id": "thi-hong-ngoc",
+      "name": "Bà Nguyễn Thị Hồng Ngọc",
+      "parentId": "huu-trong-6",
+      "rank": "Con gái thứ 2",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "13/1 Ất Hợi (1995)",
+      "gen": 7,
+      "gender": "female",
+      "hometown": "TP Hà Tĩnh",
+      "id": "thi-huyen-dieu",
+      "name": "Bà Nguyễn Thị Huyền Diệu (Giang)",
+      "parentId": "huu-quynh",
+      "rank": "Con gái trưởng",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "17/7 Nhâm Ngọ (2002)",
+      "gen": 7,
+      "gender": "male",
+      "hometown": "TP Hà Tĩnh",
+      "id": "huu-phat",
+      "name": "Ông Nguyễn Hữu Phát",
+      "parentId": "huu-quynh",
+      "rank": "Nhất Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "11/5 Ất Dậu (2005)",
+      "gen": 7,
+      "gender": "male",
+      "hometown": "Lào Cai",
+      "id": "huu-vinh",
+      "name": "Ông Nguyễn Hữu Vinh",
+      "parentId": "huu-phong",
+      "rank": "Nhất Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "bio": "Tốt nghiệp Đại học Khoa Kinh tế Kế toán.",
+      "birth": "30/6 Bính Dần (1986)",
+      "gen": 7,
+      "gender": "female",
+      "id": "thi-cuc-phuong",
+      "name": "Bà Nguyễn Thị Cúc Phương",
+      "parentId": "huu-truc",
+      "rank": "Con gái trưởng",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "09/12 Nhâm Thân (1992)",
+      "gen": 7,
+      "gender": "male",
+      "id": "huu-cuong",
+      "name": "Ông Nguyễn Hữu Cường (Nguyễn Mạnh Cường)",
+      "parentId": "huu-truc",
+      "rank": "Nhất Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "26/11 Canh Ngọ (1990)",
+      "gen": 7,
+      "gender": "female",
+      "id": "thi-noen",
+      "name": "Bà Nguyễn Thị Nôen",
+      "parentId": "huu-ngoc",
+      "rank": "Con gái đầu",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "Bính Tý (1996)",
+      "gen": 7,
+      "gender": "female",
+      "id": "thi-thien-an",
+      "name": "Bà Nguyễn Thị Thiên Ân",
+      "parentId": "huu-ngoc",
+      "rank": "Con gái thứ 2",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "20/11 Nhâm Thân (1992)",
+      "gen": 7,
+      "gender": "male",
+      "hometown": "Nghĩa Quang, Nghĩa Đàn, Nghệ An",
+      "id": "huu-duc-dang",
+      "name": "Ông Nguyễn Hữu Đức (Nguyễn Trung Đức)",
+      "parentId": "huu-dang",
+      "rank": "Nhất Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "16 Giáp Tuất (1994)",
+      "gen": 7,
+      "gender": "female",
+      "hometown": "Nghĩa Quang, Nghĩa Đàn, Nghệ An",
+      "id": "thi-ngoc-tram",
+      "name": "Bà Nguyễn Thị Ngọc Trâm",
+      "parentId": "huu-dang",
+      "rank": "Con gái thứ 2",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "11/9 Bính Tý (1996)",
+      "gen": 7,
+      "gender": "male",
+      "hometown": "Nghĩa Đàn, Nghệ An",
+      "id": "huu-hai-7",
+      "name": "Ông Nguyễn Hữu Hải (Nguyễn Ngọc Hải)",
+      "parentId": "huu-binh-6",
+      "rank": "Nhất Lang",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "22/02 Giáp Thân (2004)",
+      "gen": 7,
+      "gender": "female",
+      "hometown": "Nghĩa Đàn, Nghệ An",
+      "id": "thi-duyen",
+      "name": "Bà Nguyễn Thị Duyên",
+      "parentId": "huu-binh-6",
+      "rank": "Con gái thứ 2",
+      "anecdotes": [],
+      "spouses": []
+    },
+    {
+      "birth": "23/12 Giáp Thân (2004)",
+      "gen": 8,
+      "gender": "male",
+      "id": "huu-duc-tri",
+      "name": "Ông Nguyễn Hữu Đức Trí",
+      "parentId": "huu-trung-thanh",
+      "rank": "Đời thứ 8 • Nhất Lang",
+      "anecdotes": [],
+      "spouses": []
+    }
+  ]
+}
